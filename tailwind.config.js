@@ -8,7 +8,7 @@ export default {
    theme: {
     extend: {
       animation: {
-        zoomEffect: 'zoomOut 4s ease-out forwards',
+        zoomEffect: 'zoomOut 1.5s ease-out forwards',
       },
       keyframes: {
         zoomOut: {

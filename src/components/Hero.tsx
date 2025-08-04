@@ -54,12 +54,12 @@ const Hero = () => {
           </p> */}
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
-            <button className="group bg-amber-600 hover:bg-amber-700 text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 flex items-center gap-2">
+            <button onClick={() => window.location.href = '#products'} className="group bg-amber-600 hover:bg-amber-700 text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 flex items-center gap-2">
               Shop Now
               <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform duration-300" />
             </button>
             
-            <button className="group flex items-center gap-3 text-white hover:text-amber-300 transition-colors duration-300">
+            <button onClick={() => window.location.href = '#about'} className="group flex items-center gap-3 text-white hover:text-amber-300 transition-colors duration-300">
               <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center group-hover:bg-amber-600/30 transition-colors duration-300">
                 <Play className="h-6 w-6 ml-1" />
               </div>
