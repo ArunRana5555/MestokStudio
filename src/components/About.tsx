@@ -66,7 +66,7 @@ const About = () => {
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.pexels.com/photos/894156/pexels-photo-894156.jpeg?auto=compress&cs=tinysrgb&w=800&h=1000&fit=crop"
+                src="https://www.torani.in/cdn/shop/files/38_4161cd1b-ffeb-42ff-a8d7-c2a1d6661cb7_600x.png?v=1750222706"
                 alt="Artisan crafting syrups"
                 className="w-full h-96 lg:h-[500px] object-cover"
               />

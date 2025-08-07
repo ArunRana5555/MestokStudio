@@ -4,8 +4,6 @@ import image1 from '../assets/1_1_729b647c-30a6-40f9-8c72-66f22626ce46_400x.jpg'
 import image2 from '../assets/1_2_2f8839d2-d96a-4196-8f65-3dde94aff0d3_600x.webp';
 import image3 from '../assets/1_80df5c04-6c81-416f-8a77-e6ba8e497291_600x.webp';
 import image4 from '../assets/2_1_34ecd9b2-cbc0-4db7-8147-c7c2726e445c_400x.webp';
-import image5 from '../assets/2_704d65a5-1d26-49fe-861c-4cf557930962_600x.webp';
-import image6 from '../assets/3_3_e6126d37-bdf3-4462-98cf-7b501f61aec4_600x.webp';
 import { LayoutGrid, List } from 'lucide-react'; // Or your icon library
 
 
@@ -63,7 +61,7 @@ const Products = () => {
       name: "Champagne Embroidered Lehenga",
       category: "Saree",
       price: "₹1,25,000",
-      image: image5,
+      image: 'https://www.torani.in/cdn/shop/files/j_400x.png?v=1747213622',
       description: "Ivory champagne hand embroidered lehenga"
     },
     {
@@ -71,7 +69,7 @@ const Products = () => {
       name: "Ivory Lucknowi Anarkali",
       category: "Saree",
       price: "₹55,000",
-      image: image6,
+      image: 'https://www.torani.in/cdn/shop/files/3_11_2b16383f-c3a3-40c9-95b3-b01b6cdf95d3_400x.png?v=1740487767',
       description: "Elegant ivory chikankari anarkali set"
     },
     {
