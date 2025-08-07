@@ -13,7 +13,7 @@ const Products = () => {
   const [isGridView, setIsGridView] = useState(true);
   const [visibleCount, setVisibleCount] = useState(12);
 
-  const categories = ['All', 'Saree', 'Cape Set', 'Lehenga', 'Kurtas', 'Sharara', 'Jacket Set'];
+  const categories = ['All', 'Saree', 'Upper Set', 'Lower Set', 'Kurtas', 'Sharara', 'Jacket Set'];
 
   const products = [
     {
@@ -265,7 +265,7 @@ const Products = () => {
         <div
           className={`grid gap-4 sm:gap-6 lg:gap-8 md:gap-12 xl:gap-16 ${isGridView
             ? 'grid-cols-2 lg:grid-cols-3 md:grid-cols-3 xl:grid-cols-4' // GRID ALWAYS
-            : 'grid-cols-1'                                             
+            : 'grid-cols-1'
             }`}
         >
           {filteredProducts.slice(0, visibleCount).map((product) => (
@@ -279,14 +279,16 @@ const Products = () => {
               {/* Image + Content Wrapper */}
               <div className="flex flex-col">
                 {/* Image */}
-                <div className="w-full">
+                <div className="h-auto bg-red-100 ">
                   <img
                     src={product.image}
                     alt={product.name}
-                    className="w-full h-auto max-h-[550px] object-contain object-center"
+                    className={`object-contain object-center transition-all duration-300 ${isGridView
+                      ? 'w-full h-auto max-h-[550px]'
+                      : 'w-screen h-[100%]'
+                      }`}
                   />
                 </div>
-
                 {/* Content below image */}
                 <div className="p-2 sm:p-3 text-center">
                   <p className="uppercase tracking-wide text-[13px] font-medium text-gray-800 leading-tight">
@@ -296,6 +298,7 @@ const Products = () => {
                     {product.price}
                   </p>
                 </div>
+
               </div>
             </div>
 
@@ -304,10 +307,10 @@ const Products = () => {
 
         {/* CTA */}
         <div className="text-center mt-12">
-          {  visibleCount < products.length && (
-          <button  onClick={() => setVisibleCount(prev => prev + 12)} className="bg-amber-600 hover:bg-amber-700 text-white px-5 py-2 rounded-full font-semibold transition-colors duration-300 transform hover:scale-105">
-           View More 
-          </button>
+          {visibleCount < products.length && (
+            <button onClick={() => setVisibleCount(prev => prev + 12)} className="bg-amber-600 hover:bg-amber-700 text-white px-5 py-2 rounded-full font-semibold transition-colors duration-300 transform hover:scale-105">
+              View More
+            </button>
           )}
         </div>
       </div>
